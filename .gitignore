@@ -1,0 +1,13 @@
+# Virtual environments
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Student face images (keep private, do not publish)
+dataset/
